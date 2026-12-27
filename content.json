@@ -1,0 +1,943 @@
+{
+ "updated": "2026-12-27",
+ "settings": {
+  "email": "aguzzi.cecilia@gmail.com",
+  "instagram": "forgettableportfolio",
+  "name": "Cecilia Aguzzi",
+  "now": "Currently:",
+  "studio": "Adoratorio Studio",
+  "studioUrl": "https://adoratorio.com/"
+ },
+ "home": [
+  {
+   "type": "grid",
+   "space": "XL",
+   "items": [
+    {
+     "project": "zaza",
+     "size": "S"
+    },
+    {
+     "project": "silvia-guerrini",
+     "size": "S"
+    },
+    {
+     "project": "continentale",
+     "size": "S"
+    },
+    {
+     "project": "bids",
+     "size": "S"
+    },
+    {
+     "project": "loewe",
+     "size": "S"
+    },
+    {
+     "project": "broncio",
+     "size": "S"
+    },
+    {
+     "project": "spz",
+     "size": "S"
+    },
+    {
+     "project": "ottolinger",
+     "size": "S"
+    },
+    {
+     "project": "fabriclive",
+     "size": "S"
+    },
+    {
+     "project": "alex-valentina",
+     "size": "S"
+    },
+    {
+     "project": "mdc",
+     "size": "S"
+    },
+    {
+     "project": "recall",
+     "size": "S"
+    },
+    {
+     "project": "truecolor",
+     "size": "S"
+    },
+    {
+     "project": "il-valore-dei-miei-20-anni",
+     "size": "S"
+    },
+    {
+     "project": "birocc",
+     "size": "S"
+    },
+    {
+     "project": "cassolnovo",
+     "size": "S"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "full": "Alex Valentina",
+   "id": "alex-valentina",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/429fd0834a2a6801c0e930e31bdc808c6c07a106.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/04d90eb32f8baee44e9f5f6650ded54ac81c4e78-702x880.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Alex Valentina",
+   "url": "https://alexvalentina.com/",
+   "with": "With Giga",
+   "year": "2023"
+  },
+  {
+   "full": "Bids for Survival",
+   "id": "bids",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/8af1b7d687018b210a4c4a3db2adc430e1c5e43a.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/d77902339630aaad52a7739d9164b9149a1494fd-700x874.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Bids for Survival",
+   "url": "https://bidsforsurvival.com/",
+   "with": "With Giga",
+   "year": "2024"
+  },
+  {
+   "blocks": [
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/56a26b56f071698b59c6df045d060585f04f51cb-1440x960.jpg?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/76fec730a929b7ece89cf9400765cb2b7dabbe71-1080x1348.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.5,
+       "ratioMobile": 0.8011869436201781
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "BIROCC in the Lomellino dialect is a two-wheeled cart, usually pulled by animals such as oxen or mules, that was once used by farmers to transport hay, wood, or other goods in the fields and on farms. Today, however, it can also be used figuratively to describe an old, shabby, and rickety vehicle that can no longer properly fulfill its function."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/08d9da4938488b5690485a0e5816e4e4be69fa83-1600x2416.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.6622516556291391
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/6e9b41e2771c3e3a8d13dc30ca1551cc634b3bc5-1600x2400.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.6666666666666666
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "This is the commuter bike built in 2025 from the frame of a bicycle that had been abandoned for about 20 years in a house, left exposed to the elements. Each frame is stripped, filled, and repainted by me, in addition to the careful selection of individual components and the assembly, which is partly carried out with the help of a local bike mechanic (Cicli Bandi)."
+     ]
+    }
+   ],
+   "full": "Birocc",
+   "heading": "A commuter bike built from a frame abandoned for 20 years.",
+   "id": "birocc",
+   "thumb": {
+    "image": "https://cdn.sanity.io/images/06n5wave/production/4d7efd8303a782033a6ded841f39a89bee75e63b-720x902.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Birocc",
+   "year": "2025"
+  },
+  {
+   "blocks": [
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/8515b4ec41587aa21d776586ed54221e8f364950-2000x1333.jpg?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/a83cd67381f0743c18ac0cce140a098f7e695ae1-1080x1080.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.5003750937734435,
+       "ratioMobile": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "Broncio is an independent label founded in Vigevano (PV) in 2023 from the merger of the Emmelunga collective, active in event organization, and the Broncio project itself, which focuses on music production and artistic curation."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/c0f3a2fe8be7bbabd1ed7c3740419dce767c0ca0-2000x1333.jpg?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/57a4d84284d7e197852398d391e0d8206844006f-1066x1333.jpg?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.5003750937734435,
+       "ratioMobile": 0.7996999249812453
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/165d12977379b1b61450b5b282f47d0c10ddbc6e-1152x1152.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      },
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/f0d92728fb09cc9c632997f790d60264b43c17b1.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/36d5694536211f847db6d275acf554e83cb1c866-1080x1080.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "Broncio aims to be a key reference point for the underground music scene in the province, creating a unique space for emerging and innovative artists. The label stands out for its support of talents such as Mofw, Cecile, Moha111, and Land0000, who, through their productions and collaborations, help shape the project’s sonic and visual identity."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/5e94bf36178bf905113e46b4522c111af616ca91.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/cd6cc9cace2a88b45328d00b36482575812ff81c-1920x1080.webp?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/af2ff6ac6478befaf517eb83294dbf463a1856c4.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/fcc56840a44316491c2649883a5e0fcbb7e74281-746x1418.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.5260930888575458
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/16350498026d6138f26407694ce3242367558f20-1080x1351.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7994078460399704
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/68d78957fbefface6a274289c84adb7e7634b5ee-1080x1351.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7994078460399704
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "Mofw – Cardware is a project developed around the concept of “post-hardware,” reintroducing the physical CD as a tactile and collectible object in an era dominated by digital streaming. Inspired by early-2000s tech aesthetics, the visual direction embraced a nostalgic yet futuristic language, translating the album’s sonic identity into a cohesive and immersive digital environment. A dedicated website was created to allow free streaming of the album, serving as both an accessible platform and an extension of the project’s conceptual world. ",
+      {
+       "text": "Visit the website to explore the full experience",
+       "href": "https://mofw99.github.io/cardware/"
+      },
+      "."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/0bd3600564285534053fe62ac3f1b48f57a61fc0-1080x1351.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7994078460399704
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/1a6cddab998ff08477966051c0d3dcd43b5d4d5b-1080x1351.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7994078460399704
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/be91698a46d94c2cf23f46d441d9120df1d41d21-1080x1080.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/c937485b43d8d1e685d3cec25d36c38c9f196b26-1080x1080.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "Alongside the digital platform, a series of physical assets were designed and distributed together with the CD, including postcards and a poster that expanded the album’s visual narrative. The same tech-driven aesthetic was consistently applied across digital covers and printed materials, ensuring visual coherence between online and offline formats. The result was a hybrid release strategy that reinforced the conceptual framework of Cardware, strengthening its identity across both physical and digital dimensions."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/ea584871ccafbf4b2a69eeff601e0c37b4ad90b3.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/ba779108fa9f1f8edbd3a98a579b4d2a4baa9f75-1920x1280.webp?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/aa326808ebbc4f3c5be4a136aa900a391ce1582e.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/38e57e27499d9a53b8ca29810eaa9e02523e3456-1080x1350.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.5,
+       "ratioMobile": 0.8
+      }
+     ]
+    }
+   ],
+   "full": "Broncio",
+   "heading": "Broncio is an independent label founded in Vigevano in 2023.",
+   "id": "broncio",
+   "thumb": {
+    "image": "https://cdn.sanity.io/images/06n5wave/production/4a2239fa97f2c5815c38380ac808fb28b8669efc-720x902.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Broncio",
+   "year": "2023"
+  },
+  {
+   "full": "Cassolnovo, Lomellina (PV)",
+   "id": "cassolnovo",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/c5b133a8359188f8ea56553f0ff961f1a5aa86a2.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/f282d67628d901d797b36c3f52b6283bd038bfc5-720x904.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Cassolnovo, Lomellina (PV)",
+   "url": "https://aguzzicecilia.github.io/cassolnovo/",
+   "year": "2026"
+  },
+  {
+   "full": "Continentale",
+   "id": "continentale",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/831ced9b97f19a03d9bff9a4d788c851be75790f.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/ee492c5de3d4ae0cd93eb3a1cb8e4140da505ec0-702x880.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Continentale",
+   "url": "https://continentale.ch/",
+   "with": "With Giga",
+   "year": "2025"
+  },
+  {
+   "blocks": [
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/ced7533eea53b4328e053aa47ee8e6f48cfefc25-2560x1440.webp?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/797c5d167052476a9778b10f27e6aba3864d547e-720x899.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.8008898776418243
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "“Il valore dei miei 20 anni” is a personal project dedicated to the redesign and reinterpretation of my great-uncle’s handwritten diary from WWI, a fragile document that captures the emotional landscape of a young man entering adulthood in the midst of conflict."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/c4a0350f5704c21e9505a861055b37cbf820f5fa-1412x1764.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.800453514739229
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/ed55c90124310793e1af67c43633bb80bbefd287-1412x1764.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.800453514739229
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/b3fcb61672ded4355fea0b06f01f16023fd6990c-1412x1764.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.800453514739229
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/656e22d04263ead91c29278d4e3505969c584de4-1412x1764.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.800453514739229
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "Through typography, layout, and careful archival attention, the project seeks to honor and preserve a collection of memories that are at once tender, intimate, and devastating—revealing the human dimension behind a historical event often told only through facts and dates."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/e24af961ebbb383176d5e6b40dbb7f57b8aea341-1600x1556.webp?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/59a6ac570b9233c7c74e150043d3ccaa4027d128-1080x1348.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.0282776349614395,
+       "ratioMobile": 0.8011869436201781
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "The work was made possible thanks to the generosity of ",
+      {
+       "text": "Wise Type",
+       "href": "http://wisetype.nl/"
+      },
+      " for the use of WT Kormelink, and the photographic contribution of ",
+      {
+       "text": "Pietro Aguzzi",
+       "href": "https://pietroaguzzi.it/"
+      },
+      " and Matok Lab, whose images help contextualize and enrich the visual narrative."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/034c624ac1f9ff080bb52976e6afaca16e66405f-2560x1440.webp?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/9fe7d4861e46145562a970e2fa602acbecc40d04-1080x1348.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.8011869436201781
+      }
+     ]
+    }
+   ],
+   "full": "Il valore dei miei 20 anni",
+   "heading": "A reinterpretation of my great-uncle’s handwritten WWI diary.",
+   "id": "il-valore-dei-miei-20-anni",
+   "thumb": {
+    "image": "https://cdn.sanity.io/images/06n5wave/production/797c5d167052476a9778b10f27e6aba3864d547e-720x899.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Il valore dei miei 20 anni",
+   "year": "2025"
+  },
+  {
+   "blocks": [
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/9a7ba47f22a16f82ccf182c9a83ce04d23f49ebd-2000x1334.jpg?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/96a27a19f2172e59678bc3484660605780cba53f-1080x1080.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.4992503748125936,
+       "ratioMobile": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "Fabric Live is a series of DJ mix compilations produced by the renowned London club Fabric. Launched in 2001, the series stands out for its selections and mixes that explore electronic genres such as techno, drum & bass, grime, dubstep, and UK garage, reflecting the sounds of the club’s nights. Each volume is curated by a different DJ, including legendary names like Carl Cox, Richie Hawtin, and Skream, and it has become a point of reference for the underground music scene, particularly in the UK. ",
+      {
+       "text": "Listen on Spotify",
+       "href": "https://open.spotify.com/playlist/5dDVrODUgpWn2yYod8fKRR?si=BgIlcBU8STGr-EYitMnF2w"
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/36107b6b9e0e1b02b687efe1ec53c976dbc231ea-2560x1707.webp?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/cce8b4a73976b061c6631fe830ffa762d0206dbd-750x750.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.4997070884592854,
+       "ratioMobile": 1
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/3e5c468284814e164a9a1471321d841a1392489a-1600x1600.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/d64fe8e37552b344ba1dd42b689a322ec517e6fa-1600x1600.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/1bdef91a71b429a27e0d02a788de6661e88a679f-1600x1600.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/dd08bbbcbffd9d83315103ab63afe5b96f8d3c00-1600x1600.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "In this personal rebranding proposal, each vinyl has as its cover a general view of all the tracks included in the mix, arranged according to their duration and the value of the decibels. On the back of the vinyl you can find the songs contained in the compilation displayed on the basis of three values: bpm, energy and danceability."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/9dbb0124908255569b1761027359f32cbf081e4c-2560x1707.webp?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/88a723d6727de760881d38a678652f666f59f03b-750x936.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.4997070884592854,
+       "ratioMobile": 0.8012820512820513
+      }
+     ]
+    }
+   ],
+   "full": "FabricLive",
+   "heading": "Fabric Live is a series of DJ mixes by the London club Fabric.",
+   "id": "fabriclive",
+   "thumb": {
+    "image": "https://cdn.sanity.io/images/06n5wave/production/e8676e2d3fec82bfea37c13965363430fa0972d9-720x902.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Fabriclive",
+   "with": "With Calibro",
+   "year": "2022"
+  },
+  {
+   "blocks": [
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/b93eb7b889144abfad232e39975410cdf4118f70.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/e4982dc4ebae546ae79fcbb26836cda330f8ec03-1920x1080.webp?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/49f99f863410765d30fde450be9c1ae9ecaf2e8e.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/011cdfa449ab46559c714143569c29f38a7c8fb7-702x880.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.7977272727272727
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "The Loewe Foundation launched its Craft Prize in 2016 to showcase and celebrate newness, excellence, and artistic merit in contemporary craft. Since 2021 a digital twin of the exhibition was introduced to display the participants and their work online. For the 2024 edition we design a play of contrast between the visual cleannes of artworks' cut-outs and the rough aesthetic of the artists' process. Read more on ",
+      {
+       "text": "Giga website",
+       "href": "https://gigadesignstudio.com/projects/loewe-2024"
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/f90175e1e846754056e6c45ccb3b055abd134d52-2560x1440.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/d8cf4fc198a20c56303c5c3cbb48738431840f68-2560x1440.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/ed9a0614f0de8d1c1dd8b6f06d56b755f53afe3f-1440x1080.webp?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/ed9a0614f0de8d1c1dd8b6f06d56b755f53afe3f-1440x1080.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.3333333333333333,
+       "ratioMobile": 1.3333333333333333
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "While the homepage works as a carousel of the artworks’ cut-outs floating in space, each of the artists’ pages is a narrative editorial taking the user backwards: from the finished artwork, ready to be displayed, to the artist studio where the process is at the center, featuring materials, tools and eventually the sounds of their work through onomatopoeia."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/47f333e93c1ca6350d9c9716e127361104f18449.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/7304713c6c36db4df643308f661399da0f2f0eba-720x720.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/11ab8634a9175bed336a8fbdfc640cfca40d9333-1440x1440.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/b600b9fe9b428bd9d64d522b07ddd4bdc38e589e-2560x1440.webp?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/aeb376b7bb5f17bc2b1bb2d26b300c95587a2616-375x468.jpg?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.8012820512820513
+      }
+     ]
+    }
+   ],
+   "full": "Loewe Craft Prize",
+   "heading": "A digital twin of the Loewe Foundation Craft Prize exhibition.",
+   "id": "loewe",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/30672156ff844d8d08296f721e4cd19e990eb50d.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/011cdfa449ab46559c714143569c29f38a7c8fb7-702x880.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Loewe Craft Prize",
+   "with": "With Giga",
+   "year": "2024"
+  },
+  {
+   "full": "MASSIMODECARLO",
+   "id": "mdc",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/5118cd290cc168da7126a323e06e36d319a00030.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/ea162d18b96b2f010b20b64950394df17fcddcae-1920x1080.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "MASSIMODECARLO",
+   "url": "https://massimodecarlo.com/",
+   "with": "With Giga",
+   "year": "2023"
+  },
+  {
+   "full": "Ottolinger",
+   "id": "ottolinger",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/8ec2eb784f5e06770542019ed1a061939b8a6ff6.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/a0e3b7e9ec8bbf7262044c61a6d894a1c0c5ec38-720x404.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Ottolinger",
+   "url": "https://ottolinger.com/",
+   "with": "With Giga",
+   "year": "2023"
+  },
+  {
+   "blocks": [
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/39464765e2bbaed87f423d97efae1edb05ef7b70.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/27f24664eea874af2a87469ff72f19ca6ae220ad-1920x1080.webp?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/11f4966c4520fd96985e23d23db32cab9df38f7a.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/1f5372d2b75f1c2c795a169ebb6b6d422b5d44f1-720x900.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.8
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "Recall San Servolo is a multidisciplinary festival that transforms the Venetian island into an open-air laboratory of sound and vision during the 2025 Venice Film Festival. Combining live music, film screenings."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/0ddc6ba9ac238eb976f17884bf0ce1756b720a6e-1440x1800.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/e74c6d4a2bbaccc6ffdb8af978df3744b0db7673-1440x1800.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/3784b129b22e759337d6d6fcfb0cb91b7eb51d3a-1080x1350.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/5e030bc8b7f8b0702c566839f139c6572754981f-1440x1800.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "I designed the visual identity and festival imagery, built around three key elements: cinematic composition and framing marks recalling the language of film; the island and its mirrored reflections, expressed through symmetrical typography; and fluid visual rhythms inspired by the movement of water. Together, these elements shape an identity that visually embodies the festival’s atmosphere, suspended between cinema and sound."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/e58c117bb82a4bb5bf29b0b263e5441fad4e227f.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/1c70a8d4c834657a9ae66188ca23353801a16a10-1920x1080.webp?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/d46543b9c92a63dc382ac6999a0bd8604306402f.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/3413005242bf648911667097d148992467e0f1e6-1080x1350.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.8
+      }
+     ]
+    }
+   ],
+   "full": "Recall – San Servolo",
+   "heading": "Recall turns a Venetian island into a laboratory of sound and vision.",
+   "id": "recall",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/665c325d3ec6409b8eab3797014ebf177d6cfffb.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/1f5372d2b75f1c2c795a169ebb6b6d422b5d44f1-720x900.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Recall",
+   "with": "With Giga",
+   "year": "2025"
+  },
+  {
+   "full": "Silvia Guerrini",
+   "id": "silvia-guerrini",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/9482d0db104dff01ccc60f412e252e36814aff63.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/ffaf16dd09e6216f85948942214d1704a19fc6c5-702x880.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Silvia Guerrini",
+   "url": "https://silviaguerrini.com/",
+   "with": "With Giga",
+   "year": "2024"
+  },
+  {
+   "full": "Scuola Piccola Zattere",
+   "id": "spz",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/2ae28fb136c9c6d4f077bee358c29b816d90fa0f.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/3d427646aa3fcdb8cbf34e9725b874aa297c810c-720x900.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Scuola Piccola Zattere",
+   "url": "https://www.scuolapiccolazattere.com/",
+   "with": "With Giga",
+   "year": "2025"
+  },
+  {
+   "blocks": [
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/f1bf5438b81bca3ac66234058f346d73fa36b5de.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/ac0912ddabccba46c3724711ba2e2195f2c40051-1920x1200.webp?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/66001a83db9ad0b640859763157d6f778edb7a11.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/2b0e65a2afc20dea7b84208de020495bf69e8ff7-1080x1080.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.6,
+       "ratioMobile": 1
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/676be67de3d6a95b9956e2e5e6fc2cb0ff4f25a9.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/fb2c6b7ee5d66fa801b4dcdfafe6edbb90b8cbb8-1080x1080.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      },
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/06105ae32c2af3d59b08e7f293f84efd7f7c6e07.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/b8e1d79742cbeb9be09d3db271f5b2f463cf3544-1280x1278.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1.001564945226917
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "Guided by the mantra “In City. In Nature,” The North Face’s Urban Exploration line blends bold, modern aesthetics with the brand’s outdoor heritage. The e-commerce landing page was reimagined as an immersive experience, capturing the spirit of urban adventure and nature. The design fuses contemporary elements with rugged visuals, creating a dynamic and engaging user journey that reflects the essence of the collection. ",
+      {
+       "text": "Discover more",
+       "href": "https://gigadesignstudio.com/projects/the-north-face"
+      },
+      "."
+     ]
+    }
+   ],
+   "full": "The North Face – Black Series",
+   "heading": "An immersive landing page for The North Face Urban Exploration.",
+   "id": "tnf",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/6c1ebd2f62910f69f7088c7e9dbf953ff62ca9b7.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/c3724d6f493b490a752a74725d8feae09e8829bc-720x900.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "The North Face – Black Series",
+   "with": "With Giga",
+   "year": "2023"
+  },
+  {
+   "blocks": [
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/fa0553a3a48988e3476c11bc07f5c0a067ac21b7.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/54cb5d5d24d7cf63156acc03694c1359b606fec9-1920x1080.webp?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/7ac9d4e189c05565ca50dd2a9a90d6718dc85d4a.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/70f3031d0d7f03f81cb48c467dcf378b82e43b87-720x900.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.8
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "Truecolor is a production company based between Milan, Italy, and Switzerland, with the motto \"Bad Decisions Make Good Stories,\" embodying a spontaneous and creative spirit that permeates their work in film and video production. ",
+      {
+       "text": "Visit website",
+       "href": "https://truecolorfilms.com/"
+      },
+      "."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/c07dee9c9e4fa550d986d6fce54d08e22aa28edc-989x1236.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8001618122977346
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/4c380c5e17a8f07ee1b69e3b707230c12797dc0c-1080x1350.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/68e5b3f96eef2cc3dc7422c2f1139b8b11380934-970x1236.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7847896440129449
+      },
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/1bd33596de0d3394a0aa91a30670567ff98cb9b3.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/e1e874a04b9bfa6aa2265297f26f341b7515a850-1080x1350.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "For Truecolor, I developed their visual identity, drawing inspiration from the concept of \"true color\" — a dynamic pairing of bold, vibrant colors that create striking contrasts and convey a sense of energy and intensity, mirroring their approach to storytelling."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/6ab448d35f94ce58c991a40ea392c9a5043d4b74-1440x810.webp?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/7f823b2ebca3849510e24fb1ac794167fae8f117-1080x1529.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.7063440156965337
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/5ab898ddbd99d77d77fad2064a549b585dd08416-1526x2160.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7064814814814815
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/c6823c9dc400c4b1ad8a14b2ac445191a9129ff8-1526x2160.webp?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7064814814814815
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "The typography, inspired by film credits, incorporates a tilted angle to evoke the grids of cameras or photographic lenses, while the dynamic logo plays with motion and focus, reflecting the fluidity of their video work; the visual identity extends across various materials, including business cards and the website, capturing these same principles."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/a13ba45ff31194d03c5a86e58e49d1c97ba719e8.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/07efff8bf984158ef752901fdc38fa993b2fbef2-1920x1080.webp?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/48bf7f5ea998a8b4099bd7c3c46540b2b63bd845.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/f8b240a43910f331f4829dce68f9d9420cd600db-1080x1350.webp?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.8
+      }
+     ]
+    }
+   ],
+   "full": "Truecolor",
+   "heading": "Truecolor is a production company based between Milan, Italy, and Switzerland.",
+   "id": "truecolor",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/86a02ca3bf2d1ee8569946216d09cd47f18d4a84.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/70f3031d0d7f03f81cb48c467dcf378b82e43b87-720x900.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Truecolor",
+   "with": "With Giga",
+   "year": "2026"
+  },
+  {
+   "full": "Zazà",
+   "id": "zaza",
+   "thumb": {
+    "video": "https://cdn.sanity.io/files/06n5wave/production/643ae6f45d11ad449d15729500beaadcf3ab4267.mp4",
+    "poster": "https://cdn.sanity.io/images/06n5wave/production/8802095b02576476d73f900aba20aa3585f716bb-702x880.webp?w=720&fit=max&auto=format&q=85"
+   },
+   "title": "Zazà",
+   "url": "https://z-a-z-a.space/",
+   "with": "With Giga",
+   "year": "2025"
+  }
+ ]
+}
