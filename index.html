@@ -1,262 +1,367 @@
-﻿<!DOCTYPE html>
-<html lang="it">
-<head id="cecilia-aguzzi" data-template-set="cecilia-aguzzi-theme">
-  <meta charset="UTF-8">
-  <title>Cecilia Aguzzi</title>
-  <meta name="title" content="Cecilia Aguzzi">
-  <meta name="description" content="Graphic Designer based in Milan. My work focuses on typography, posters, visual identity, books and data visualization.">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimal-ui">
-  <meta name="mobile-web-app-capable" content="yes">
-  <link rel="shortcut icon" sizes="1024x1024" href="wp-content/uploads/cec.png">
-  <link rel="stylesheet" href="https://use.typekit.net/bbh1dwn.css">
-  <link rel="stylesheet" href="wp-content/themes/cecilia/reset.css">
-  <link rel="stylesheet" href="wp-content/themes/cecilia/style.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cecilia Aguzzi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- condivisione -->
+<!-- /condivisione -->
+<link rel="preconnect" href="https://06n5wave.apicdn.sanity.io" crossorigin>
+<link rel="preconnect" href="https://cdn.sanity.io" crossorigin>
+<link rel="stylesheet" href="https://use.typekit.net/bbh1dwn.css">
+<style>
+:root{
+  color-scheme:light;
+  /* 🎨 Color */ --black:#000;--white:#fff;--grey:#888;
+  /* 📏 Spacing */ --xs:5px;--s:10px;--p:20px;--row:80px;--section:140px;--info:33px;
+  /* spazio sotto a ogni blocco, scelto dal CMS */ --sp-None:0px;--sp-XS:var(--xs);--sp-S:var(--s);--sp-M:60px;--sp-L:var(--row);--sp-XL:var(--section);
+  /* 📐 Grid */ --cols:16;--gutter:10px;--margin:10px;
+  /* 🔤 Typography */ --font:'univers-next-pro-condensed',"Arial Narrow",sans-serif;--size-s:12px;--size-m:calc(100vw*60/1440);--size-l:calc(100vw*112/1440)
+}
+@media(max-width:1024px){:root{--cols:12;--row:60px}}
+@media(max-width:700px){:root{--cols:4;--section:120px;--size-m:calc(100vw*24/375);--size-l:calc(100vw*38/375)}}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+body{background:var(--white);color:var(--black);font:800 var(--size-s)/1.1 var(--font);font-stretch:75%;letter-spacing:.24px;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;width:100%}
+.project :is(img,video){height:auto;background:#eee}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid #06f;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Header */
+.header{position:fixed;inset:0 0 auto;z-index:20;padding:var(--margin);color:#fff;mix-blend-mode:difference;pointer-events:none;display:grid;grid-template-columns:1fr 1fr;column-gap:var(--gutter);font-size:var(--size-s)}
+.header a{pointer-events:auto;justify-self:start}
+.header h1{font:inherit;letter-spacing:inherit}
+.header .info{grid-column:1/-1;margin-top:20px}
+.header .close{display:inline-block;margin-top:10px;transition:opacity .2s}
+.header .close::before{content:"";position:absolute;width:64px;height:40px;transform:translate(-10px,-12px)}
+
+
+/* Heading */
+.heading{font-size:var(--size-l);line-height:.8;letter-spacing:0;text-transform:uppercase;text-align:center;text-wrap:balance;padding-inline:var(--margin);font-weight:900;text-box:trim-both cap alphabetic}
+
+/* Griglia a 16 colonne (12 su tablet, 4 su mobile). Thumb: S = 2 colonne, M = 4 */
+.home{padding-top:var(--info)}
+.grid{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:var(--row) var(--gutter);padding-inline:var(--margin)}
+.thumb{--n:2;--c:calc((100vw - 2*var(--margin) - (var(--cols) - 1)*var(--gutter))/var(--cols));--w:calc(var(--c)*var(--n) + var(--gutter)*(var(--n) - 1));--h:calc(var(--w)*1.25);display:block;grid-column:span var(--n)}
+.M{--n:4}
+.thumb .media{height:var(--h);overflow:hidden;background:#eee;margin-bottom:10px}
+.thumb img,.thumb video{height:100%;object-fit:cover}
+.thumb .cta{margin-top:10px}
+
+/* Misure del titolo: L centrato, M a sinistra, S piccolo sempre maiuscolo */
+.heading.m{font-size:var(--size-m);text-align:left}
+.heading.s{font:inherit;letter-spacing:inherit;text-align:left;text-box:normal}
+
+/* Testi: quattro posti da 4 colonne. Dal CMS si sceglie 4 (tutti) o 2 (il primo e il terzo, gli altri restano spenti) */
+.columns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--row) var(--gutter);padding-inline:var(--margin)}
+.two>:nth-child(odd){grid-column:1/span 2}
+.two>:nth-child(even){grid-column:3/span 2}
+.big .heading{padding:0;margin-bottom:var(--s)}
+.columns h2:not(.heading){font:inherit;letter-spacing:inherit;text-transform:uppercase;margin-bottom:var(--s)}
+.columns p{white-space:pre-line}
+.columns p span{display:block;padding-left:var(--s);text-indent:calc(-1*var(--s))} /* se una riga va a capo, rientra */
+@media(max-width:700px){.columns.big{grid-template-columns:1fr}}
+.columns p+h2{margin-top:var(--row)}
+.columns p+p{margin-top:var(--p)}
+.columns a{text-decoration:underline}
+@media(max-width:700px){.columns{grid-template-columns:repeat(2,minmax(0,1fr))}.two>:nth-child(n){grid-column:auto}}
+
+/* Pagina progetto */
+.media-full,.media-half{margin-bottom:var(--gutter)}
+.media-half{display:grid;grid-template-columns:1fr 1fr;gap:var(--gutter);padding-inline:var(--margin);align-items:start}
+.project>:last-child:not(.text){margin-bottom:0}
+.project .heading{margin-bottom:var(--s)}
+.text{white-space:pre-line;max-width:880px;padding-inline:var(--margin);margin-bottom:var(--sp-M)}
+/* Link, tre comportamenti:
+   1. azione (Discover more, Visit website, Close, mail, Instagram): fermo, in hover lampeggia
+   2. sottolineato (stampa e premi): in hover la sottolineatura sparisce
+   3. nei testi dei progetti: lampeggia, in hover si ferma */
+.text a{animation:blink 1.4s steps(1) infinite}
+.text a:is(:hover,:focus-visible){animation:none}
+.thumb:is(:hover,:focus-visible) .cta,.header a:is(:hover,:focus-visible),.footer a:is(:hover,:focus-visible){animation:blink .8s steps(1) infinite}
+.columns a:is(:hover,:focus-visible){text-decoration:none}
+@keyframes blink{0%,30%,45%,68%{opacity:1}22%,38%,54%,84%{opacity:0}} /* nervoso: scatti di durata diversa */
+@media(max-width:700px){.media-half{grid-template-columns:1fr}}
+
+/* Footer */
+.footer{display:grid;grid-template-columns:1fr 1fr;gap:var(--gutter);padding:var(--margin)}
+
+
+/* Sfondo in hover: il video della thumb ridotto a due toni sgranati */
+#haze{position:fixed;inset:0;z-index:-1;width:100%;height:100%;opacity:0;transition:opacity .5s;pointer-events:none}
+#haze.on{opacity:1}
+.home,.footer{color:var(--ink,var(--black));transition:color .3s}
+/* Il testo e' il negativo di quello che ha sotto. Sotto la thumb attiva lo sfondo si apre in una macchia piena, quindi niente box */
+.invert :is(.home p,.home .heading,.columns h2,.footer p){color:#fff;mix-blend-mode:difference}
+.invert .thumb:is(:hover,:focus-visible) p{color:var(--ink);mix-blend-mode:normal}
+
+
+/* Righelli: S = spacer, G = griglia */
+#rule{position:absolute;inset:0 0 auto;z-index:15;pointer-events:none}
+#rule i{position:absolute;display:grid;place-items:center;background:rgb(255 0 90/.28);color:#c0003f;font:700 11px/1 ui-monospace,Menlo,monospace;letter-spacing:0;white-space:nowrap}
+#rule i.off{background:rgb(255 150 0/.35);color:#9a4a00}
+#rule i.small{place-items:center end}
+#rule i.small b{background:#c0003f;color:#fff;padding:1px 3px}
+#rule i b{font:inherit}
+#lines{position:fixed;inset:0;z-index:14;pointer-events:none;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:var(--gutter);padding-inline:var(--margin)}
+#lines i{background:rgb(0 110 255/.12)}
+#rule[hidden],#lines[hidden]{display:none}
+</style>
 </head>
 <body>
-  <!-- Header fisso -->
-  <header class="site-header">
-    Cecilia Aguzzi
-  </header>
+<header class="header" id="header"></header>
+<main id="main" tabindex="-1" style="outline:0"></main>
+<footer class="footer" id="footer"></footer>
+<canvas id="haze" aria-hidden="true"></canvas>
+<div id="rule" hidden aria-hidden="true"></div><div id="lines" hidden aria-hidden="true"></div>
+<script>
+{
+// Contenuti: con un id si leggono da Sanity, senza id (o se Sanity non risponde) da content.json
+const SANITY='06n5wave';
+const $=id=>document.getElementById(id), main=$('main'), at=f=>f&&(/^https?:/.test(f)?f:'m/'+f);
+const cors=f=>/^https?:/.test(f)?'anonymous':null; // serve all'hover per leggere i colori del video
+const mobile=matchMedia('(max-width:700px)'), calm=matchMedia('(prefers-reduced-motion:reduce)');
+let data, homeScroll=0, view=null;
 
-  <main>
-    <!-- Sezione Progetti -->
-    <section class="projects-section">
-      <div class="projects-flex">
+// h('tag.classe', {attributi}, ...figli): i contenuti entrano sempre come testo
+function h(tag,attr,...kids){
+  const [t,...c]=tag.split('.'), e=document.createElement(t);
+  if(c.length)e.className=c.join(' ');
+  for(const k in attr||{})if(attr[k]!=null)e.setAttribute(k,attr[k]);
+  e.append(...kids.flat().filter(k=>k!=null&&k!==''));
+  return e;
+}
+const link=(href,text)=>h('a',/^https?:/.test(href)?{href,target:'_blank',rel:'noopener noreferrer'}:{href},text);
 
-        <!-- Zazà -->
-        <a href="https://z-a-z-a.space/" target="_blank" rel="noopener" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/zaza/zaza-thumb.mp4" autoplay muted loop playsinline poster="wp-content/uploads/zaza/zaza-thumb-fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">Zazà<br>With Giga</div>
-            <div class="project-year">2025</div>
-            <div class="project-cta">Visit website</div>
-          </div>
-        </a>
+// I video si caricano e partono solo quando sono vicini allo schermo
+const seen=new IntersectionObserver(list=>{for(const {target:v,isIntersecting:on} of list){
+  if(on&&!calm.matches){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause();
+}},{rootMargin:'200px'});
+function video(src,poster,alt){
+  const v=h('video',{loop:'',playsinline:'',preload:'none',poster:at(poster),'data-src':at(src),crossorigin:cors(src),'aria-label':alt});
+  v.muted=true;seen.observe(v);return v;
+}
+const image=(src,alt,eager)=>h('img',{crossorigin:cors(src),src:at(src),alt,loading:eager?'eager':'lazy',decoding:'async'});
+function media(i,alt,eager,wide){
+  const m=mobile.matches&&!wide, small=m&&(i.videoMobile||i.imageMobile);
+  const e=i.video?video(small||i.video,small?i.posterMobile:i.poster,alt):image(small||i.image,alt,eager);
+  e.style.aspectRatio=small?i.ratioMobile:i.ratio; // lo spazio c'e' gia' prima che arrivi il file: niente salti
+  return e;
+}
+// Prima immagine del progetto: si scarica gia' in hover, cosi' al clic e' pronta
+const heroes=new Map();
+function hero(p){
+  const i=p.blocks[0].items[0], m=mobile.matches, src=i.video?(m&&i.posterMobile||i.poster):(m&&i.imageMobile||i.image);
+  if(!heroes.has(src)){const g=new Image();g.crossOrigin=cors(src);g.src=at(src);heroes.set(src,g.decode().catch(()=>{}))}
+  return heroes.get(src);
+}
 
-        <!-- Birocc -->
-        <a href="https://www.instagram.com/p/DLNZKeUo0Ti/?hl=it&img_index=1" target="_blank" rel="noopener" class="project-thumb">
-          <div class="project-media">
-            <img src="wp-content/uploads/birocc/birocc-thumb.jpg" alt="Birocc project thumbnail">
-          </div>
-          <div class="project-info">
-            <div class="project-title">Birocc</div>
-            <div class="project-year">2025</div>
-            <div class="project-cta">Discover more</div>
-          </div>
-        </a>
+const byId=id=>data.projects.find(p=>p.id===id);
+function thumb({project,size}){
+  const p=byId(project), t=p.thumb;
+  const m=t.video?video(size==='S'?t.video:t.large||t.video,t.poster,p.title):image(t.image,p.title);
+  const href=p.url||p.link||(p.blocks?'#'+p.id:null);
+  return h((href?'a':'div')+'.thumb.'+size,!href?null:p.url?{href,target:'_blank',rel:'noopener noreferrer'}:{href},
+    h('div.media',null,m),h('p',null,p.title),p.with?h('p',null,p.with):null,p.year?h('p',null,p.year):null,href?h('p.cta',null,p.url?'Visit website':'Discover more'):null);
+}
+// Un testo (parole e link) diviso in righe, una per ogni a capo
+function lines(t){
+  const out=[[]];
+  for(const x of [t].flat())if(x.href)out.at(-1).push(link(x.href,x.text));else x.split('\n').forEach((s,n)=>{if(n)out.push([]);out.at(-1).push(s)});
+  return out.map(l=>h('span',null,l));
+}
+// Spazio sotto al blocco: None, XS, S, M, L, XL. Senza scelta vale quello del CSS
+const spaced=(e,b)=>{if(b.space)e.style.marginBottom=`var(--sp-${b.space})`;return e};
+const homeBlock={
+  grid:b=>h('section.grid',null,b.items.map(thumb)),
+  columns:b=>h('section.columns'+(b.count===2?'.two':'.four')+(b.titleSize==='M'?'.big':''),null,b.columns.map(c=>h('div',null,h(b.titleSize==='M'?'h2.heading.m':'h2',null,c.title),c.text.map(t=>t.title?h('h2',null,t.title):h('p',null,lines(t)))))),
+  title:b=>h('h2.heading.'+(b.size||'L').toLowerCase(),null,b.text)
+};
+const projectBlock={
+  text:b=>h('p.text',null,b.text.map(s=>s.href?link(s.href,s.text):s)),
+  media:(b,p,n)=>h('section.media-'+b.size,null,b.items.map((i,k)=>media(i,`${p.full}, ${n+1}${b.items.length>1?' '+'ab'[k]:''}`,n===0)))
+};
 
-        <!-- Silvia Guerrini -->
-        <a href="https://silviaguerrini.com/" target="_blank" rel="noopener" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/silvia-guerrini/silvia-guerrini-thumb.mp4" autoplay muted loop playsinline poster="wp-content/uploads/silvia-guerrini/silvia-guerrini-thumb-fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">Silvia Guerrini<br>With Giga</div>
-            <div class="project-year">2024</div>
-            <div class="project-cta">Visit website</div>
-          </div>
-        </a>
+// Favicon e descrizione dalle impostazioni. L'immagine social va anche scritta nell'HTML pubblicato: WhatsApp e gli altri non eseguono gli script
+function head(){
+  const {name,description,favicon,share}=data.settings, set=(tag,key,val,out)=>{if(!out)return;let e=document.head.querySelector(`${tag}[${key}="${val}"]`);if(!e){e=h(tag,{[key]:val});document.head.append(e)}e.setAttribute(tag==='link'?'href':'content',out)};
+  set('link','rel','icon',favicon&&(favicon.endsWith('.svg')?favicon:favicon+'?w=128&h=128&fit=crop'));
+  set('meta','name','description',description);set('meta','property','og:title',name);set('meta','property','og:description',description);
+  set('meta','property','og:image',share&&share+'?w=1200&h=630&fit=crop&fm=jpg');
+}
+function footer(){
+  const {name,email,instagram:ig}=data.settings, br=()=>h('br');
+  $('footer').replaceChildren(h('p',null,'Last update ',h('time',{datetime:data.updated},data.updated.slice(2).split('-').reverse().join('.')),br(),'All rights reserved © '+name),
+    h('p',null,link('mailto:'+email,email),br(),ig?link(`https://www.instagram.com/${ig}/`,'@'+ig):null));
+}
+function header(p){
+  const {name,now,studio,studioUrl}=data.settings;
+  $('header').replaceChildren(p?link('#home',name):h('h1',null,name),
+    p?h('div.info',null,h('h1',null,p.full),p.with?h('p',null,p.with):null,h('p',null,p.year),h('a.close',{href:'#home',id:'close'},'Close')):h('p.now',null,now?now+' ':null,studioUrl?link(studioUrl,studio):studio||null));
+}
+const current=()=>{const p=byId(location.hash.slice(1));return p?.blocks?p:null};
+let turn=0, homeNodes=null;
+async function go(){
+  const me=++turn, p=current();
+  if((p?p.id:'home')===view)return;
+  if(p)await Promise.race([hero(p),new Promise(r=>setTimeout(r,2500))]); // si resta sulla home finche' l'immagine non c'e'
+  if(me!==turn)return;
+  render(); // taglio secco: la pagina appare intera, con la prima immagine gia' pronta
+}
+function render(){
+  const project=current();
+  if(view==='home'&&project)homeScroll=scrollY;
+  seen.disconnect();haze.off();
+  header(project);
+  main.className=project?'project':'home';
+  if(project){
+    const out=project.blocks.map((b,n)=>spaced(projectBlock[b.type](b,project,n),b));
+    if(project.heading)out.splice(1,0,h('h2.heading',null,project.heading)); // titolo grande dopo l'apertura
+    main.replaceChildren(...out);
+  }else{ // la home si costruisce una volta sola: tornando indietro e' gia' piena
+    homeNodes?homeNodes.forEach(n=>n.querySelectorAll('video').forEach(v=>seen.observe(v))):homeNodes=data.home.map(b=>spaced(homeBlock[b.type](b),b));
+    main.replaceChildren(...homeNodes);
+  }
+  $('footer').hidden=!!project;$('footer').style.display=project?'none':'';
+  document.title=project?project.tab||data.settings.name+' – '+project.full:data.settings.tab||data.settings.name;
+  scrollTo(0,project?0:homeScroll);
+  if(view!==null)main.focus({preventScroll:true});
+  view=project?project.id:'home';
+  requestAnimationFrame(rulers);
+}
+// Sfondo in hover, "soglia": il video, sfocatissimo, diventa due toni presi dai suoi colori, con il bordo che si sgrana
+const haze=(()=>{
+  const c=(w,h)=>Object.assign(document.createElement('canvas'),{width:w,height:h}), ctx=(k,o)=>k.getContext('2d',o);
+  const tiny=c(12,8), mid=c(48,30), soft=c(192,120), T=ctx(tiny,{willReadFrequently:true}), X=ctx(mid), B=ctx(soft);
+  const F=$('haze'), gl=F.getContext('webgl2',{antialias:false}), u={};
+  let src=null,timer=0,raf=0,fresh=true,first=true,lo=0,hi=1,dark=[0,0,0],light=[1,1,1],tone=1,at=null,now=[0,0,1,1,1];
+  const lum=(p,i)=>p[i]*.3+p[i+1]*.59+p[i+2]*.11, L=v=>v[0]*.3+v[1]*.59+v[2]*.11;
+  const FRAG=`#version 300 es
+  precision highp float;uniform sampler2D t;uniform vec2 r;uniform float time,dpr,lo,hi,tone;uniform vec3 dark,light;uniform vec4 cap;out vec4 o;
+  float hash(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+  float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);}
+  float fbm(vec2 p){float a=.5,v=0.;for(int i=0;i<4;i++){v+=a*noise(p);p=p*2.03+7.1;a*=.5;}return v;}
+  float N(vec2 p){return clamp((dot(texture(t,clamp(p,.02,.98)).rgb,vec3(.3,.59,.11))-lo)/max(hi-lo,.22),0.,1.);} // luce sempre da 0 a 1, anche nei video chiari
+  void main(){
+    vec2 uv=gl_FragCoord.xy/r,q=uv*vec2(r.x/r.y,1.);float g=hash(floor(gl_FragCoord.xy/dpr)+floor(time*12.)*3.7);
+    vec2 w=vec2(fbm(q*1.6+time*.12),fbm(q*1.6+9.3-time*.1))-.47;
+    float h=N(uv+w*.35)+(fbm(q*2.4-time*.08)-.47)*.55;
+    float k=length((uv-cap.xy+w*cap.zw*1.1)/cap.zw); // la macchia piena sotto il testo della thumb attiva
+    h=mix(tone*1.6-.3,h,smoothstep(1.,2.3,k));
+    o=vec4(mix(dark,light,step(.5+(g-.5)*.46,h)),1);
+  }`;
+  let ok=false;
+  if(gl){
+    const sh=(k,x)=>{const e=gl.createShader(k);gl.shaderSource(e,x);gl.compileShader(e);if(!gl.getShaderParameter(e,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(e));return e}, P=gl.createProgram();
+    gl.attachShader(P,sh(gl.VERTEX_SHADER,'#version 300 es\nvoid main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0,1);}'));
+    gl.attachShader(P,sh(gl.FRAGMENT_SHADER,FRAG));gl.linkProgram(P);ok=gl.getProgramParameter(P,gl.LINK_STATUS);
+    if(ok){gl.useProgram(P);gl.bindVertexArray(gl.createVertexArray());gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());
+      for(const [k,v] of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,v);
+      gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);for(const k of ['r','time','dpr','lo','hi','tone','dark','light','cap'])u[k]=gl.getUniformLocation(P,k)}
+  }
+  function draw(ms){
+    if(!src)return;
+    const d=Math.min(devicePixelRatio||1,1.5),W=Math.round(innerWidth*d),H=Math.round(innerHeight*d);
+    if(F.width!==W||F.height!==H){F.width=W;F.height=H}
+    now=now.map((v,i)=>v+(at[i]-v)*.18);
+    gl.viewport(0,0,W,H);gl.uniform2f(u.r,W,H);gl.uniform1f(u.time,calm.matches?0:ms/1000);gl.uniform1f(u.dpr,d);gl.uniform1f(u.lo,lo);gl.uniform1f(u.hi,hi);
+    gl.uniform1f(u.tone,now[4]);gl.uniform4f(u.cap,now[0],now[1],now[2],now[3]);gl.uniform3fv(u.dark,dark);gl.uniform3fv(u.light,light);gl.drawArrays(gl.TRIANGLES,0,3);
+    raf=requestAnimationFrame(draw);
+  }
+  function tick(){
+    if(!(src.tagName==='VIDEO'?src.readyState>1:src.naturalWidth))return;
+    const w=src.videoWidth||src.naturalWidth,h=src.videoHeight||src.naturalHeight,z=Math.min(w/12,h/8);
+    T.globalAlpha=fresh||calm.matches?1:.2; // la scia: ogni fotogramma copre solo in parte il precedente
+    T.drawImage(src,(w-12*z)/2,(h-8*z)/2,12*z,8*z,0,0,12,8);
+    for(const k of [X,B]){k.imageSmoothingEnabled=true;k.imageSmoothingQuality='high'}
+    X.drawImage(tiny,0,0,48,30);B.drawImage(mid,0,0,192,120);
+    // i due toni: il punto piu' scuro e il piu' chiaro del video
+    const all=T.getImageData(0,0,12,8).data;let a=0,b=0;for(let i=4;i<all.length;i+=4){if(lum(all,i)<lum(all,a))a=i;if(lum(all,i)>lum(all,b))b=i}
+    lo=lum(all,a)/255;hi=lum(all,b)/255;
+    const rgb=i=>[all[i]/255,all[i+1]/255,all[i+2]/255];
+    dark=lo>.35?[0,0,0]:rgb(a).map(v=>v*.6);light=rgb(b).map(v=>hi<.6?Math.min(1,v+.35):v);
+    // dove sta il testo della thumb, e se li' conviene la macchia chiara o scura
+    const t=[...src.closest('.thumb').querySelectorAll('p')],p=t[0].getBoundingClientRect(),e=t[t.length-1].getBoundingClientRect(),W=innerWidth,H=innerHeight;
+    const cx=(p.left+Math.min(p.width,170)/2)/W, cy=(p.top+e.bottom)/2/H, cell=(v,n)=>Math.max(0,Math.min(n-1,Math.floor(v*n)));
+    const l=(lum(T.getImageData(cell(cx,12),cell(cy,8),1,1).data,0)/255-lo)/Math.max(hi-lo,.22);
+    if(first){tone=l>.5?1:0;first=false} // si decide una volta per thumb: il testo non cambia mentre il video gira
+    at=[cx,1-cy,105/W,(e.bottom-p.top)*.72/H,tone];if(fresh)now=[...at];
+    document.body.style.setProperty('--ink',L(tone?light:dark)>.42?'#000':'#fff');
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,soft);
+    if(!raf)raf=requestAnimationFrame(draw);
+    fresh=false;F.classList.add('on');document.body.classList.add('invert');
+  }
+  const safe=()=>{try{tick()}catch{clearInterval(timer);src=null}}; // pixel non leggibili: niente sfondo, il resto funziona
+  return{
+    on(el){if(!ok||el===src)return;src=el;first=true;clearInterval(timer);safe();timer=setInterval(safe,50)},
+    off(){clearInterval(timer);cancelAnimationFrame(raf);raf=0;src=null;F.classList.remove('on');document.body.classList.remove('invert');document.body.style.removeProperty('--ink');setTimeout(()=>{if(!src)fresh=true},500)}
+  };
+})();
+const over=e=>{const t=e.target.closest?.('.thumb'), m=t?.querySelector('video,img');if(m)haze.on(m);else haze.off()};
+if(matchMedia('(hover:hover)').matches)main.addEventListener('mouseover',over);
+main.addEventListener('mouseleave',()=>haze.off());
+main.addEventListener('focusin',e=>{if(e.target.matches('.thumb:focus-visible'))over(e)});
+main.addEventListener('focusout',()=>haze.off());
 
-        <a href="projects/diario/index.html" class="project-thumb">
-          <div class="project-media">
-            <img src="wp-content/uploads/diario/diario-thumb.jpg" alt="Fabriclive project thumbnail">
-          </div>
-          <div class="project-info">
-            <div class="project-title">Il valore dei miei 20 anni</div>
-            <div class="project-year">2025</div>
-            <div class="project-cta">Discover more</div>
-          </div>
-        </a>
-
-        <!-- Continentale -->
-        <a href="https://continentale.ch/" target="_blank" rel="noopener" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/continentale/continentale-thumb.mp4" autoplay muted loop playsinline poster="wp-content/uploads/continentale/continentale-thumb-fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">Continentale<br>With Giga</div>
-            <div class="project-year">2025</div>
-            <div class="project-cta">Visit website</div>
-          </div>
-        </a>
-
-        <!-- Bids for Survival -->
-        <a href="https://bidsforsurvival.com/" target="_blank" rel="noopener" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/bidsforsurvival/bidsforsurvival-thumb.mp4" autoplay muted loop playsinline poster="wp-content/uploads/bidsforsurvival/bidsforsurvival-thumb-fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">Bids for Survival<br>With Giga</div>
-            <div class="project-year">2024</div>
-            <div class="project-cta">Visit website</div>
-          </div>
-        </a>
-
-        <!-- Loewe -->
-        <a href="projects/loewe/index.html" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/loewe/loewecp-thumb.mp4" autoplay muted loop playsinline poster="wp-content/uploads/loewe/loewecp-thumb-fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">Loewe Craft Prize<br>With Giga</div>
-            <div class="project-year">2024</div>
-            <div class="project-cta">Discover more</div>
-          </div>
-        </a>
-
-        <!-- Broncio -->
-        <a href="projects/broncio/index.html" class="project-thumb">
-          <div class="project-media">
-            <img src="wp-content/uploads/broncio/broncio-thumb.jpg" alt="Broncio project thumbnail">
-          </div>
-          <div class="project-info">
-            <div class="project-title">Broncio</div>
-            <div class="project-year">2023</div>
-            <div class="project-cta">Discover more</div>
-          </div>
-        </a>
-
-        <!-- Scuola Piccola Zattere -->
-        <a href="https://www.scuolapiccolazattere.com/" target="_blank" rel="noopener" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/spz/szp-thumb.mp4" autoplay muted loop playsinline poster="wp-content/uploads/spz/spz-thumb-fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">Scuola Piccola Zattere<br>With Giga</div>
-            <div class="project-year">2025</div>
-            <div class="project-cta">Visit website</div>
-          </div>
-        </a>
-
-        <!-- Ottolinger -->
-        <a href="https://ottolinger.com/" target="_blank" rel="noopener" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/ottolinger/ottolinger-thumb.mp4" autoplay muted loop playsinline poster="wp-content/uploads/ottolinger/ottolinger-thumb-fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">Ottolinger<br>With Giga</div>
-            <div class="project-year">2023</div>
-            <div class="project-cta">Visit website</div>
-          </div>
-        </a>
-
-        <!-- Fabriclive -->
-        <a href="projects/fabriclive/index.html" class="project-thumb">
-          <div class="project-media">
-            <img src="wp-content/uploads/fabriclive/fabriclive-thumb.jpg" alt="Fabriclive project thumbnail">
-          </div>
-          <div class="project-info">
-            <div class="project-title">Fabriclive<br>With Calibro</div>
-            <div class="project-year">2022</div>
-            <div class="project-cta">Discover more</div>
-          </div>
-        </a>
-
-        <!-- Alex Velntina -->
-        <a href="https://alexvalentina.com/" target="_blank" rel="noopener" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/alex-valentina/alex-valentina-thumb.mp4" autoplay muted loop playsinline poster="wp-content/uploads/alex-valentina/alex-valentina-thumb-fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">Alex Velntina<br>With Giga</div>
-            <div class="project-year">2023</div>
-            <div class="project-cta">Visit website</div>
-          </div>
-        </a>
-
-        <!-- MDC -->
-        <a href="https://massimodecarlo.com/" target="_blank" rel="noopener" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/mdc/mdc-01.mp4" autoplay muted loop playsinline poster="wp-content/uploads/mdc/mdc-01_fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">MASSIMODECARLO<br>With Giga</div>
-            <div class="project-year">2023</div>
-            <div class="project-cta">Visit website</div>
-          </div>
-        </a>
-
-        <!-- Recall – San Servolo -->
-        <a href="projects/recall/index.html" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/recall/recall-thumb.mp4" autoplay muted loop playsinline poster="wp-content/uploads/recall/recall-thumb-fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">Recall<br>With Giga</div>
-            <div class="project-year">2025</div>
-            <div class="project-cta">Discover more</div>
-          </div>
-        </a>
-
-        <!-- Cassolnovo, Lomellina (PV) -->
-        <a href="https://aguzzicecilia.github.io/cassolnovo/" target="_blank" rel="noopener" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/cassolo/cassolnovo-thumb.mp4" autoplay muted loop playsinline poster="wp-content/uploads/cassolo/cassolnovo-thumb-fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">Cassolnovo, Lomellina (PV)</div>
-            <div class="project-year">2026</div>
-            <div class="project-cta">Visit website</div>
-          </div>
-        </a>
-
-        <!-- Truecolor -->
-        <a href="projects/truecolor/index.html" class="project-thumb">
-          <div class="project-media">
-            <video src="wp-content/uploads/truecolor/truecolor-thumb.mp4" autoplay muted loop playsinline poster="wp-content/uploads/truecolor/truecolor-thumb-fallback.jpg"></video>
-          </div>
-          <div class="project-info">
-            <div class="project-title">Truecolor<br>With Giga</div>
-            <div class="project-year">2026</div>
-            <div class="project-cta">Discover more</div>
-          </div>
-        </a>
-
-  <!-- Bio 
-    <section class="bio-section">
-      <div class="bio-block">
-        <h2>Currently</h2>
-        <p>Graphic e Web Designer<br>Adoratorio, BS.</p>
-      </div>
-      <div class="bio-block">
-        <h2>About</h2>
-        <p>Graphic Designer based in Milan. My work focuses on webdesign,typography, posters, visual identity and books.</p>
-      </div>
-      <div class="bio-block">
-        <h2>Work experiene</h2>
-        <p>2021<br>Graphic Designer<br>Era Studio, Berlino.<br><br>
-        2022<br>Graphic e Web Designer<br>Calibro, Milano.<br><br>
-        2022<br>Graphic Designer<br>ATIO, Bergamo.<br><br>
-        2022–25<br>Graphic e Web Designer<br>Giga, Milano.</p>
-      </div>
-      <div class="bio-block">
-        <h2>Side projects</h2>
-      <p>Listen <a href="https://open.spotify.com/playlist/3PhfGAaVLcplN6iO5I5eg4?trackId=6miahXSZE01l2lNDqNCfxQ" target="_blank">extrawet:25</a> playlist<br>
-        Enquire for <a href="mailto:aguzzi.cecilia@gmail.com">Birocc</a></p>
-      </div>-->
-
-
-
-
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="footer-col">
-      Graphic Designer<br>Milan, Italy
-    </div>
-    <div class="footer-col">
-      2026 &copy;<br><a href="mailto:aguzzi.cecilia@gmail.com">aguzzi.cecilia@gmail.com</a>
-    </div>
-  </footer>
-  <script>
-    // Aggiorna automaticamente l'anno nel footer
-    document.getElementById('footer-year').textContent = new Date().getFullYear();
-  </script>
+// S mostra gli spacer: distanze verticali reali fra i blocchi. In arancio quelle fuori dalla scala
+const SCALE=[5,10,20,60,80,120,140];
+function rulers(){
+  const box=$('rule'); if(box.hidden)return;
+  const out=[], R=e=>{const r=e.getBoundingClientRect();return{l:r.left,r:r.right,t:r.top+scrollY,b:r.bottom+scrollY}};
+  const add=(l,w,t,b,min=2)=>{const g=Math.round(b-t);if(g<min)return;const i=h('i',null,h('b',null,String(g)));if(!SCALE.includes(g))i.classList.add('off');if(g<24)i.classList.add('small');i.style.cssText=`left:${l}px;width:${w}px;top:${t}px;height:${b-t}px`;out.push(i)};
+  const stack=(list,full)=>list.reduce((a,b)=>{const p=R(a),n=R(b);full?add(0,innerWidth,p.b,n.t):add(n.l,n.r-n.l,p.b,n.t);return b});
+  const blocks=[...main.children];if(getComputedStyle($('footer')).display!=='none')blocks.push($('footer'));
+  if(!blocks.length)return;
+  add(0,innerWidth,0,R(blocks[0]).t); stack(blocks,true);
+  for(const g of document.querySelectorAll('.grid')){
+    const rows=new Map();for(const c of g.children){const q=R(c),k=Math.round(q.t),o=rows.get(k);rows.set(k,{t:q.t,b:Math.max(q.b,o?o.b:0)})}
+    [...rows.values()].sort((a,b)=>a.t-b.t).reduce((a,b)=>(add(0,innerWidth,a.b,b.t),b));
+  }
+  for(const c of document.querySelectorAll('.thumb,.columns>div'))stack([...c.children]);
+  if(mobile.matches)for(const m of document.querySelectorAll('.media-half'))stack([...m.children]);
+  box.replaceChildren(...out);
+}
+new ResizeObserver(rulers).observe(document.body);
+function toggle(id){
+  const e=$(id);e.hidden=!e.hidden;
+  if(id==='lines')e.replaceChildren(...Array.from({length:+getComputedStyle(document.documentElement).getPropertyValue('--cols')},()=>h('i')));
+  rulers();
+}
+addEventListener('hashchange',go);
+for(const k of ['pointerover','focusin','touchstart'])main.addEventListener(k,e=>{const p=byId(e.target.closest?.('a.thumb')?.hash.slice(1));if(p?.blocks)hero(p)},{passive:true});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&view!=='home')location.hash='home'});
+mobile.addEventListener('change',()=>{homeNodes=null;if(data)render()});
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+const QUERY=`{
+  "updated":*[_type in ["home","project","settings"]]|order(_updatedAt desc)[0]._updatedAt,
+  "settings":*[_id=="settings"][0]{name,now,studio,studioUrl,email,instagram,tab,description,"favicon":favicon.asset->url,"share":share.asset->url},
+  "home":*[_id=="home"][0].blocks[hidden!=true]{"type":_type,space,size,text,count,titleSize,columns[]{title,text},items[hidden!=true]{"project":project->slug.current,size}},
+  "projects":*[_type=="project"]{"id":slug.current,title,with,year,url,heading,tab,"full":coalesce(full,title),
+    "thumb":{"image":thumb.image.asset->url,"video":thumb.video.asset->url},
+    blocks[hidden!=true]{"type":_type,space,size,text,items[]{
+      "image":image.asset->url,"ratio":image.asset->metadata.dimensions.aspectRatio,"video":video.asset->url,
+      "imageMobile":imageMobile.asset->url,"ratioMobile":imageMobile.asset->metadata.dimensions.aspectRatio,"videoMobile":videoMobile.asset->url}}}
+}`;
+// Dalla forma di Sanity a quella di content.json
+function shape(d){
+  const w=(u,n)=>u&&`${u}?w=${n}&fit=max&auto=format&q=85`, none=o=>Object.fromEntries(Object.entries(o).filter(([,v])=>v!=null));
+  const line=b=>{const l=b.children.map(c=>{const k=b.markDefs?.find(m=>c.marks?.includes(m._key));return k?{text:c.text,href:k.href}:c.text});return l.length===1&&typeof l[0]==='string'?l[0]:l};
+  const media=(i,n)=>none(i.video?{video:i.video,poster:w(i.image,n),videoMobile:i.imageMobile&&i.videoMobile,posterMobile:i.videoMobile&&w(i.imageMobile,1080),ratio:i.ratio,ratioMobile:i.videoMobile&&i.ratioMobile}
+    :{image:w(i.image,n),imageMobile:w(i.imageMobile,1080),ratio:i.ratio,ratioMobile:i.ratioMobile});
+  const blocks=l=>l?.map(b=>b.type==='textBlock'?{type:'text',space:b.space||undefined,text:(b.text||[]).flatMap((x,n)=>[n?'\n\n':'',line(x)].flat()).filter(Boolean)}:{type:'media',space:b.space||undefined,size:b.size,items:(b.items||[]).filter(i=>i.image).map(i=>media(i,b.size==='half'?1440:2560))}).filter(b=>b.type==='text'||b.items.length);
+  const projects=d.projects.map(p=>{const b=blocks(p.blocks);return none({...p,url:p.url,thumb:none(p.thumb.video?{video:p.thumb.video,poster:w(p.thumb.image,720)}:{image:w(p.thumb.image,720)}),blocks:b?.length&&b[0].type==='media'?b:null})});
+  const has=new Set(projects.map(p=>p.id));
+  const home=(d.home||[]).map(b=>b.type==='gridBlock'?{type:'grid',space:b.space||'XL',items:(b.items||[]).filter(i=>has.has(i.project)).map(i=>({project:i.project,size:i.size||'S'}))}
+    :b.type==='titleBlock'?{type:'title',space:b.space||'S',size:b.size||'L',text:b.text}:{type:'columns',space:b.space||'XL',count:b.count,titleSize:b.titleSize||'S',columns:(b.columns||[]).map(c=>({title:c.title,text:(c.text||[]).map(b=>b.style==='h2'?{title:b.children.map(x=>x.text).join('')}:line(b))}))});
+  return{updated:d.updated.slice(0,10),settings:none(d.settings),home,projects};
+}
+addEventListener('error',e=>{const t=e.target;if(t.crossOrigin&&t.matches?.('img,video')){t.removeAttribute('crossorigin');t.src=t.currentSrc||t.src}},true);
+const json=u=>fetch(u).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
+const local=()=>json('content.json');
+(SANITY?json(`https://${SANITY}.apicdn.sanity.io/v2025-02-19/data/query/production?perspective=published&query=${encodeURIComponent(QUERY)}`).then(r=>shape(r.result)).catch(e=>{console.warn('Sanity non risponde',e);return local()}):local())
+.then(d=>{data=d;head();footer();go()}).catch(()=>{main.textContent='Contenuti non caricati: ricarica la pagina.'});
+}
+</script>
 </body>
 </html>
-
-
