@@ -2,9 +2,11 @@
  "updated": "2026-12-27",
  "settings": {
   "email": "aguzzi.cecilia@gmail.com",
+  "favicon": "https://cdn.sanity.io/images/06n5wave/production/d0c04ebc30c4f3277ba6f90f90bfc2f7af932836-512x512.png",
   "instagram": "forgettableportfolio",
   "name": "Cecilia Aguzzi",
   "now": "Currently:",
+  "share": "https://cdn.sanity.io/images/06n5wave/production/8f92aba72338be16db1b1d8c398ef485243aa5b8-1200x630.png",
   "studio": "Adoratorio Studio",
   "studioUrl": "https://adoratorio.com/"
  },
@@ -76,6 +78,74 @@
     {
      "project": "cassolnovo",
      "size": "S"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "space": "XL",
+   "count": 2,
+   "titleSize": "M",
+   "columns": [
+    {
+     "title": "Press & Collab",
+     "text": [
+      [
+       {
+        "text": "“Cardware” di MOFW: tutto quello che ci siamo dimenticati di spedire",
+        "href": "https://www.parkettchannel.it/cardware-di-mofw-tutto-quello-che-ci-siamo-dimenticati-di-spedire/"
+       },
+       ", Parkett, 2026\n",
+       {
+        "text": "Il valore dei miei 20 anni",
+        "href": "https://pittogramma.xyz/projects/il-valore-dei-miei-20-anni"
+       },
+       ", Pittogramma, 2026\n",
+       {
+        "text": "Archivio Storico di Cassolnovo",
+        "href": "https://pittogramma.xyz/projects/cassolnovo-lomellina-pv"
+       },
+       ", Pittogramma, 2026"
+      ]
+     ]
+    },
+    {
+     "title": "Awards",
+     "text": [
+      [
+       "Loewe Foundation Craft Prize – ",
+       {
+        "text": "Lovie Awards",
+        "href": "https://winners.lovieawards.com/categories/details/2024/websites-mobile-sites/websites-mobile-sites-general/art/"
+       },
+       ", Gold, General Art, 2024\nLoewe Foundation Craft Prize – ",
+       {
+        "text": "Lovie Awards",
+        "href": "https://winners.lovieawards.com/categories/details/2024/websites-mobile-sites/website-mobile-site-craft/best-navigation-structure/"
+       },
+       ", Bronze, Best Navigation & Structure, 2024\nBid(s) for Survival – ",
+       {
+        "text": "Lovie Awards",
+        "href": "https://winners.lovieawards.com/categories/details/2025/websites-mobile-sites/websites-mobile-sites-general/weird-experimental/"
+       },
+       ", Gold, Weird & Experimental, 2025\nBid(s) for Survival – ",
+       {
+        "text": "Lovie Awards",
+        "href": "https://winners.lovieawards.com/categories/details/2025/websites-mobile-sites/websites-mobile-sites-general/art/"
+       },
+       ", Silver, General Art, 2025\nBid(s) for Survival – ",
+       {
+        "text": "People’s Lovie",
+        "href": "https://winners.lovieawards.com/categories/details/2025/websites-mobile-sites/websites-mobile-sites-general/art/"
+       },
+       ", General Art, 2025\nOttolinger – ",
+       {
+        "text": "Ecommerce Design Awards",
+        "href": "https://www.ecomdesignawards.com/websites/ottolinger"
+       },
+       ", Store of the Day, 2024"
+      ]
+     ]
     }
    ]
   }
