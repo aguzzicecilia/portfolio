@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-30",
  "settings": {
   "email": "aguzzi.cecilia@gmail.com",
   "favicon": "https://cdn.sanity.io/images/06n5wave/production/d0c04ebc30c4f3277ba6f90f90bfc2f7af932836-512x512.png",
@@ -32,7 +32,7 @@
      "size": "S"
     },
     {
-     "project": "loewe",
+     "project": "loewe-craft-prize",
      "size": "S"
     },
     {
@@ -60,7 +60,7 @@
      "size": "S"
     },
     {
-     "project": "recall",
+     "project": "recall-san-servolo",
      "size": "S"
     },
     {
@@ -214,6 +214,84 @@
      "text": [
       "This is the commuter bike built in 2025 from the frame of a bicycle that had been abandoned for about 20 years in a house, left exposed to the elements. Each frame is stripped, filled, and repainted by me, in addition to the careful selection of individual components and the assembly, which is partly carried out with the help of a local bike mechanic (Cicli Bandi)."
      ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/008722529c3e293bf14c09f3d8bd72751b34859e-2880x2160.jpg?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/20a41756902ffe70b16d6c3401410c4128eea919-750x936.jpg?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.3333333333333333,
+       "ratioMobile": 0.8012820512820513
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/0de907877897d8e71a8ffd2cce8ed91a9ca7d273-1410x1882.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7492029755579172
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/d74cb43871d284de476a2ba36f6a90f870694e4f-1410x1882.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7492029755579172
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/6b3ecb4ee9e92fa87b5129031ddc9fbcd4f590bd-1410x1882.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7492029755579172
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/5149fa94529ec7c7504f6ec35cb9b7a467ecd393-1410x1882.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7492029755579172
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "This is the commuter bike built in 2025 from the frame of a bicycle that had been abandoned for about 20 years in a house, left exposed to the elements. Each frame is stripped, filled, and repainted by me, in addition to the careful selection of individual components and the assembly, which is partly carried out with the help of a local bike mechanic (Cicli Bandi)."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/915c16ae691626f0c5eb913848c12a367a9871ac-1410x1882.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7492029755579172
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/ca2748ec7a786385a45aa423fda6081c945f1481-1410x1882.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7492029755579172
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "This is the commuter bike built in 2025 from the frame of a bicycle that had been abandoned for about 20 years in a house, left exposed to the elements. Each frame is stripped, filled, and repainted by me, in addition to the careful selection of individual components and the assembly, which is partly carried out with the help of a local bike mechanic (Cicli Bandi)."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/4cefbee86a57a725ce58c187629b50b2ad8df56c-3000x2000.jpg?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/04034c2304528dbf4fa71cf1669d1516e9f18566-2160x2696.jpg?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.5,
+       "ratioMobile": 0.8011869436201781
+      }
+     ]
     }
    ],
    "full": "Birocc",
@@ -262,13 +340,13 @@
      "size": "half",
      "items": [
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/165d12977379b1b61450b5b282f47d0c10ddbc6e-1152x1152.jpg?w=1440&fit=max&auto=format&q=85",
-       "ratio": 1
+       "video": "https://cdn.sanity.io/files/06n5wave/production/361bd4b429dedef11dd8e859d5af3f5f44c96516.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/07fa20573bf8664621a43c0cf98c68525b791157-2160x2700.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
       },
       {
-       "video": "https://cdn.sanity.io/files/06n5wave/production/f0d92728fb09cc9c632997f790d60264b43c17b1.mp4",
-       "poster": "https://cdn.sanity.io/images/06n5wave/production/36d5694536211f847db6d275acf554e83cb1c866-1080x1080.webp?w=1440&fit=max&auto=format&q=85",
-       "ratio": 1
+       "image": "https://cdn.sanity.io/images/06n5wave/production/f328bcab997618f8bcc1167d080a0e4a7c537b50-1080x1350.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
       }
      ]
     },
@@ -283,12 +361,8 @@
      "size": "full",
      "items": [
       {
-       "video": "https://cdn.sanity.io/files/06n5wave/production/5e94bf36178bf905113e46b4522c111af616ca91.mp4",
-       "poster": "https://cdn.sanity.io/images/06n5wave/production/cd6cc9cace2a88b45328d00b36482575812ff81c-1920x1080.webp?w=2560&fit=max&auto=format&q=85",
-       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/af2ff6ac6478befaf517eb83294dbf463a1856c4.mp4",
-       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/fcc56840a44316491c2649883a5e0fcbb7e74281-746x1418.webp?w=1080&fit=max&auto=format&q=85",
-       "ratio": 1.7777777777777777,
-       "ratioMobile": 0.5260930888575458
+       "image": "https://cdn.sanity.io/images/06n5wave/production/26c30396fbb30122c4f0b84633f5369da233ac06-1920x1080.jpg?w=2560&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777
       }
      ]
     },
@@ -297,12 +371,27 @@
      "size": "half",
      "items": [
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/16350498026d6138f26407694ce3242367558f20-1080x1351.webp?w=1440&fit=max&auto=format&q=85",
-       "ratio": 0.7994078460399704
+       "image": "https://cdn.sanity.io/images/06n5wave/production/7aa575ddc3633a3afeff3a2d696f80103563d715-1410x1766.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.79841449603624
       },
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/68d78957fbefface6a274289c84adb7e7634b5ee-1080x1351.webp?w=1440&fit=max&auto=format&q=85",
-       "ratio": 0.7994078460399704
+       "video": "https://cdn.sanity.io/files/06n5wave/production/c98d9372573ea846e5a24273261a4663dd373289.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/ff29baed6d1324a8d359970449857ccf5cb3c6a6-2160x2700.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/18bd83f359a03eacda3498bcd0158f6b3ed6f3d5-1080x1350.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/93b6f507e622a1266ac85ec16730814d6ad95150-1080x1350.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
       }
      ]
     },
@@ -322,12 +411,36 @@
      "size": "half",
      "items": [
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/0bd3600564285534053fe62ac3f1b48f57a61fc0-1080x1351.webp?w=1440&fit=max&auto=format&q=85",
-       "ratio": 0.7994078460399704
+       "image": "https://cdn.sanity.io/images/06n5wave/production/165d12977379b1b61450b5b282f47d0c10ddbc6e-1152x1152.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
       },
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/1a6cddab998ff08477966051c0d3dcd43b5d4d5b-1080x1351.webp?w=1440&fit=max&auto=format&q=85",
-       "ratio": 0.7994078460399704
+       "video": "https://cdn.sanity.io/files/06n5wave/production/fe813240a2d1dc499b1660d3ab3cf629327f5c0f.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/66fbe0661a4764b64062c7548bb6606114cacf6d-2160x2160.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "Mofw – Cardware is a project developed around the concept of “post-hardware,” reintroducing the physical CD as a tactile and collectible object in an era dominated by digital streaming. Inspired by early-2000s tech aesthetics, the visual direction embraced a nostalgic yet futuristic language, translating the album’s sonic identity into a cohesive and immersive digital environment. A dedicated website was created to allow free streaming of the album, serving as both an accessible platform and an extension of the project’s conceptual world. ",
+      {
+       "text": "Visit the website to explore the full experience",
+       "href": "https://mofw99.github.io/cardware/"
+      },
+      "."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/8d3bfa4994277766403bb5d5a5d59c82b03fe5dc-2880x1920.jpg?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/834b827a49ff85ba55541756567e085613557584-1080x1080.jpg?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.5,
+       "ratioMobile": 1
       }
      ]
     },
@@ -336,12 +449,26 @@
      "size": "half",
      "items": [
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/be91698a46d94c2cf23f46d441d9120df1d41d21-1080x1080.webp?w=1440&fit=max&auto=format&q=85",
-       "ratio": 1
+       "image": "https://cdn.sanity.io/images/06n5wave/production/23f4415761637a69426fb9fdeb702a18b2e09117-1410x1412.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.9985835694050992
       },
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/c937485b43d8d1e685d3cec25d36c38c9f196b26-1080x1080.webp?w=1440&fit=max&auto=format&q=85",
-       "ratio": 1
+       "image": "https://cdn.sanity.io/images/06n5wave/production/50320d165835ee954ea9e41823e3098fbeedeb1a-1410x1412.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.9985835694050992
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/01c13457d32d30a2a9653980c6dae9138d6db468-1410x1412.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.9985835694050992
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/04c26ff339e05da05debe4d50bc00dc2b5fa2f67-1410x1412.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.9985835694050992
       }
      ]
     },
@@ -353,14 +480,58 @@
     },
     {
      "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/94f7dabb7f64d31e87e751a58ca24bc05188479b.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/1243ad0b2a463e99a94241ed9de08e485b3a7921-2456x3080.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7974025974025974
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/fc86cb2069a74c25d2be18e677230c58cc83b674-1080x1351.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7994078460399704
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/cbead0402f1b23f473eaa346f66be5e6ca0847a1-1410x1768.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7975113122171946
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/3b41414dc62b5dfd1566b97837a320b27abeae10-1080x1351.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7994078460399704
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/5d3b62c85d66b3c23581ce647d2ed29fb57ded35.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/8d4d2b4bdae3f24e70cf423d53eea669f270c726-2160x2700.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      },
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/79e2bbff15d7f77e806555fdd231e1024779e7b9-1080x1351.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7994078460399704
+      }
+     ]
+    },
+    {
+     "type": "media",
      "size": "full",
      "items": [
       {
-       "video": "https://cdn.sanity.io/files/06n5wave/production/ea584871ccafbf4b2a69eeff601e0c37b4ad90b3.mp4",
-       "poster": "https://cdn.sanity.io/images/06n5wave/production/ba779108fa9f1f8edbd3a98a579b4d2a4baa9f75-1920x1280.webp?w=2560&fit=max&auto=format&q=85",
-       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/aa326808ebbc4f3c5be4a136aa900a391ce1582e.mp4",
-       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/38e57e27499d9a53b8ca29810eaa9e02523e3456-1080x1350.webp?w=1080&fit=max&auto=format&q=85",
-       "ratio": 1.5,
+       "video": "https://cdn.sanity.io/files/06n5wave/production/427eedc40b9a7bfc0eacc59d71c2031cbe1e374e.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/4783c03288dcfa09f133f0a503b864d84dda6615-2880x1620.jpg?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/76e7915ea6548f1509a582456a9f5fac7aea6b13.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/172157fc2691468c75b8be6fff582ce038ecada1-1620x2025.jpg?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
        "ratioMobile": 0.8
       }
      ]
@@ -602,12 +773,12 @@
      "size": "full",
      "items": [
       {
-       "video": "https://cdn.sanity.io/files/06n5wave/production/b93eb7b889144abfad232e39975410cdf4118f70.mp4",
-       "poster": "https://cdn.sanity.io/images/06n5wave/production/e4982dc4ebae546ae79fcbb26836cda330f8ec03-1920x1080.webp?w=2560&fit=max&auto=format&q=85",
-       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/49f99f863410765d30fde450be9c1ae9ecaf2e8e.mp4",
-       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/011cdfa449ab46559c714143569c29f38a7c8fb7-702x880.webp?w=1080&fit=max&auto=format&q=85",
+       "video": "https://cdn.sanity.io/files/06n5wave/production/d8dcf7470988e61a58de23d1dd63c2cdf4296d39.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/7916d43cc6af780d7bc76791808a2dc8bb54d5e4-1920x1080.jpg?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/346a3534caba6420ffe4712ddcca4b273fbf1bf8.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/c484b38fdf866aae76ef8d86c55b1b6709091db6-540x720.jpg?w=1080&fit=max&auto=format&q=85",
        "ratio": 1.7777777777777777,
-       "ratioMobile": 0.7977272727272727
+       "ratioMobile": 0.75
       }
      ]
     },
@@ -626,12 +797,13 @@
      "size": "half",
      "items": [
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/f90175e1e846754056e6c45ccb3b055abd134d52-2560x1440.webp?w=1440&fit=max&auto=format&q=85",
-       "ratio": 1.7777777777777777
+       "video": "https://cdn.sanity.io/files/06n5wave/production/0829edd3bba513fd3172265e25ec7e93fb58904d.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/95b86f38fa870561d14e6839e33ea0db4d1406ba-1080x1350.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
       },
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/d8cf4fc198a20c56303c5c3cbb48738431840f68-2560x1440.webp?w=1440&fit=max&auto=format&q=85",
-       "ratio": 1.7777777777777777
+       "image": "https://cdn.sanity.io/images/06n5wave/production/b00debc16480d4449f40494aae97c6e34b8a0ebf-1410x1762.png?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8002270147559591
       }
      ]
     },
@@ -640,10 +812,12 @@
      "size": "full",
      "items": [
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/ed9a0614f0de8d1c1dd8b6f06d56b755f53afe3f-1440x1080.webp?w=2560&fit=max&auto=format&q=85",
-       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/ed9a0614f0de8d1c1dd8b6f06d56b755f53afe3f-1440x1080.webp?w=1080&fit=max&auto=format&q=85",
-       "ratio": 1.3333333333333333,
-       "ratioMobile": 1.3333333333333333
+       "video": "https://cdn.sanity.io/files/06n5wave/production/93b3a99b613f297c140b8d6c0faf80f3939161ec.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/48f18ce7a60352e83ee8966574bae4b90f3dd9c9-1920x1080.jpg?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/ec60aab11ae33ef53ab2d19b28d475d22652e501.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/c91c319ab167b726dd8abcbc94544ef78aa640f7-1080x1350.jpg?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.8
       }
      ]
     },
@@ -658,13 +832,13 @@
      "size": "half",
      "items": [
       {
-       "video": "https://cdn.sanity.io/files/06n5wave/production/47f333e93c1ca6350d9c9716e127361104f18449.mp4",
-       "poster": "https://cdn.sanity.io/images/06n5wave/production/7304713c6c36db4df643308f661399da0f2f0eba-720x720.webp?w=1440&fit=max&auto=format&q=85",
-       "ratio": 1
+       "image": "https://cdn.sanity.io/images/06n5wave/production/134eca371393e5ff43f348af94510df5d3b9c947-1410x1762.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8002270147559591
       },
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/11ab8634a9175bed336a8fbdfc640cfca40d9333-1440x1440.jpg?w=1440&fit=max&auto=format&q=85",
-       "ratio": 1
+       "video": "https://cdn.sanity.io/files/06n5wave/production/e1677a666626b19fd3d3923aea69f37bd4268e76.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/47effed951ce816c5b3a137935a6ea46399ebc9e-720x900.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
       }
      ]
     },
@@ -673,8 +847,83 @@
      "size": "full",
      "items": [
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/b600b9fe9b428bd9d64d522b07ddd4bdc38e589e-2560x1440.webp?w=2560&fit=max&auto=format&q=85",
-       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/aeb376b7bb5f17bc2b1bb2d26b300c95587a2616-375x468.jpg?w=1080&fit=max&auto=format&q=85",
+       "video": "https://cdn.sanity.io/files/06n5wave/production/15f3bc95b3cb9e85ac784560b074cce09dc9bfa1.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/7228e39b9a296efea1d6135c1fa5ab50c4f451cb-1920x1080.jpg?w=2560&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/f87de45b203ca1872372a2ded9016d3405a436eb.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/5d9659042a2b363bf95b308377dadefa7dbc2e2c-1080x1350.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      },
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/62668c011c6955604c0afc869c58231f310eefb6.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/bed7af9b34f0e7fdadfe410f495a945aea19a0e6-810x1080.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.75
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "space": "S",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/305e2baae331e9c135e2b2fbfb582687ef85570a-1410x1762.png?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8002270147559591
+      },
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/9bcd626f0309070a65eac8523e6cc3aacf5a6929.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/283dcb0b7ca2cc2e5a51652dfb291a234559b976-1080x1350.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/f9c43319fb7b8c6e8058b8ba88cb73be6bbe4629.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/f3fbc1fbac49e31f0e29cd8696981f18a6f5058b-1920x1080.jpg?w=2560&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/82b0e17b683178dbec547cb27faeb47d55705fff-1410x1762.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8002270147559591
+      },
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/f1df0c8cbc5cf660c5fcfc7374529a7395c2d613.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/8af05cf84d2e2ca601159505818f5c448b239013-1080x1350.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": [
+      "While the homepage works as a carousel of the artworks’ cut-outs floating in space, each of the artists’ pages is a narrative editorial taking the user backwards: from the finished artwork, ready to be displayed, to the artist studio where the process is at the center, featuring materials, tools and eventually the sounds of their work through onomatopoeia."
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/1ebef4c8850e5cf9ac23ba5db0e481c8b423c3ad-2880x1620.jpg?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/db7854c241a4b163d387ea122b1909cbbc9311b0-750x936.jpg?w=1080&fit=max&auto=format&q=85",
        "ratio": 1.7777777777777777,
        "ratioMobile": 0.8012820512820513
       }
@@ -683,7 +932,7 @@
    ],
    "full": "Loewe Craft Prize",
    "heading": "A digital twin of the Loewe Foundation Craft Prize exhibition.",
-   "id": "loewe",
+   "id": "loewe-craft-prize",
    "thumb": {
     "video": "https://cdn.sanity.io/files/06n5wave/production/30672156ff844d8d08296f721e4cd19e990eb50d.mp4",
     "poster": "https://cdn.sanity.io/images/06n5wave/production/011cdfa449ab46559c714143569c29f38a7c8fb7-702x880.webp?w=720&fit=max&auto=format&q=85"
@@ -723,10 +972,8 @@
      "size": "full",
      "items": [
       {
-       "video": "https://cdn.sanity.io/files/06n5wave/production/39464765e2bbaed87f423d97efae1edb05ef7b70.mp4",
-       "poster": "https://cdn.sanity.io/images/06n5wave/production/27f24664eea874af2a87469ff72f19ca6ae220ad-1920x1080.webp?w=2560&fit=max&auto=format&q=85",
-       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/11f4966c4520fd96985e23d23db32cab9df38f7a.mp4",
-       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/1f5372d2b75f1c2c795a169ebb6b6d422b5d44f1-720x900.webp?w=1080&fit=max&auto=format&q=85",
+       "image": "https://cdn.sanity.io/images/06n5wave/production/06198881cd37a6953cdc37ef0a31a607bbdc75fa-1344x756.png?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/9ba36be2edd4c52343aa715f1945d881eba9d10e-896x1120.png?w=1080&fit=max&auto=format&q=85",
        "ratio": 1.7777777777777777,
        "ratioMobile": 0.8
       }
@@ -743,11 +990,40 @@
      "size": "half",
      "items": [
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/0ddc6ba9ac238eb976f17884bf0ce1756b720a6e-1440x1800.webp?w=1440&fit=max&auto=format&q=85",
+       "image": "https://cdn.sanity.io/images/06n5wave/production/3e3cb99915696a3ca2a5cdf08cdfe053fd0cd04d-1440x1800.jpg?w=1440&fit=max&auto=format&q=85",
        "ratio": 0.8
       },
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/e74c6d4a2bbaccc6ffdb8af978df3744b0db7673-1440x1800.webp?w=1440&fit=max&auto=format&q=85",
+       "image": "https://cdn.sanity.io/images/06n5wave/production/16e1478e2def9205c0fb43c182b4dcf4843df120-896x1120.png?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.8
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "full",
+     "items": [
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/22cfdf60f79db1fcd9967ea491e11d96563d2b05.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/646da247f274addf64cd373ccfebd08a3a8c83fb-3840x2160.jpg?w=2560&fit=max&auto=format&q=85",
+       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/55a9e9bbac7e1b663bfd75354bd6bbf85d46ecca.mp4",
+       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/0b0cfde9e8dc393ad044869198a4e6bcfe56c13f-2160x2700.jpg?w=1080&fit=max&auto=format&q=85",
+       "ratio": 1.7777777777777777,
+       "ratioMobile": 0.8
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "size": "half",
+     "items": [
+      {
+       "image": "https://cdn.sanity.io/images/06n5wave/production/3f5143f61ccfd33a7f10694e51e4303396a557bf-900x1199.jpg?w=1440&fit=max&auto=format&q=85",
+       "ratio": 0.7506255212677231
+      },
+      {
+       "video": "https://cdn.sanity.io/files/06n5wave/production/70c549ea5e660311b5479bba6006539cf8d1bc7d.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/ce8f77966202f88adc0010a059d5e7affdec964c-2160x2700.jpg?w=1440&fit=max&auto=format&q=85",
        "ratio": 0.8
       }
      ]
@@ -757,11 +1033,12 @@
      "size": "half",
      "items": [
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/3784b129b22e759337d6d6fcfb0cb91b7eb51d3a-1080x1350.webp?w=1440&fit=max&auto=format&q=85",
+       "video": "https://cdn.sanity.io/files/06n5wave/production/7989c9462a5ccbf78a7db73b1b090cf119d465ea.mp4",
+       "poster": "https://cdn.sanity.io/images/06n5wave/production/ff779851a11da87b86a9b4b072b6c63f884ce4ff-2160x2700.jpg?w=1440&fit=max&auto=format&q=85",
        "ratio": 0.8
       },
       {
-       "image": "https://cdn.sanity.io/images/06n5wave/production/5e030bc8b7f8b0702c566839f139c6572754981f-1440x1800.webp?w=1440&fit=max&auto=format&q=85",
+       "image": "https://cdn.sanity.io/images/06n5wave/production/d4273bb453eda67dbacbb177d7aea5bc11460eb5-1440x1800.jpg?w=1440&fit=max&auto=format&q=85",
        "ratio": 0.8
       }
      ]
@@ -777,10 +1054,8 @@
      "size": "full",
      "items": [
       {
-       "video": "https://cdn.sanity.io/files/06n5wave/production/e58c117bb82a4bb5bf29b0b263e5441fad4e227f.mp4",
-       "poster": "https://cdn.sanity.io/images/06n5wave/production/1c70a8d4c834657a9ae66188ca23353801a16a10-1920x1080.webp?w=2560&fit=max&auto=format&q=85",
-       "videoMobile": "https://cdn.sanity.io/files/06n5wave/production/d46543b9c92a63dc382ac6999a0bd8604306402f.mp4",
-       "posterMobile": "https://cdn.sanity.io/images/06n5wave/production/3413005242bf648911667097d148992467e0f1e6-1080x1350.webp?w=1080&fit=max&auto=format&q=85",
+       "image": "https://cdn.sanity.io/images/06n5wave/production/e3b38b9db934e5f3449a8ba9ffea3e4aafc7fcfc-1344x756.png?w=2560&fit=max&auto=format&q=85",
+       "imageMobile": "https://cdn.sanity.io/images/06n5wave/production/a1b933b0ef49d53f34b4c9022a12999aaa0915e0-896x1120.png?w=1080&fit=max&auto=format&q=85",
        "ratio": 1.7777777777777777,
        "ratioMobile": 0.8
       }
@@ -789,12 +1064,11 @@
    ],
    "full": "Recall – San Servolo",
    "heading": "Recall turns a Venetian island into a laboratory of sound and vision.",
-   "id": "recall",
+   "id": "recall-san-servolo",
    "thumb": {
-    "video": "https://cdn.sanity.io/files/06n5wave/production/665c325d3ec6409b8eab3797014ebf177d6cfffb.mp4",
-    "poster": "https://cdn.sanity.io/images/06n5wave/production/1f5372d2b75f1c2c795a169ebb6b6d422b5d44f1-720x900.webp?w=720&fit=max&auto=format&q=85"
+    "image": "https://cdn.sanity.io/images/06n5wave/production/9ba36be2edd4c52343aa715f1945d881eba9d10e-896x1120.png?w=720&fit=max&auto=format&q=85"
    },
-   "title": "Recall",
+   "title": "Recall – San Servolo",
    "with": "With Giga",
    "year": "2025"
   },
